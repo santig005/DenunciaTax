@@ -66,13 +66,13 @@ public class Salidas
         Propietario flota=flotasPlataforma.get(posFlota);
         Taxi esteTax=flota.getTaxi(posTaxi);
         String mensaje=esteTax.getMensaje();
-        if(mensaje.length()>4){
+        if(!mensaje.isBlank()){
             System.out.println(flota.getPropietario()+" le ha enviado el siguiente mensaje:");
             System.out.println(mensaje);
             System.out.println(" ");
         }
         else{
-            System.out.println(flota.getPropietario()+" no le ha enviado ningún mensaje:");
+            System.out.println(flota.getPropietario()+" no le ha enviado ningún mensaje");
             System.out.println(" ");
         }
     }

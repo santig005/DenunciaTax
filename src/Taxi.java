@@ -1,9 +1,7 @@
 import java.util.ArrayList;
-import java.util.Scanner;
 
 public class Taxi
 {
-    Scanner scan=new Scanner(System.in);
     private String placa;
     private String nameDriver;
     private String mensajeConductor=" ";
@@ -42,32 +40,29 @@ public class Taxi
     }
 
     public static Taxi crearTaxi(){
-        Scanner scan=new Scanner(System.in);
         System.out.println("Escriba la placa del taxi");
-        String pla=scan.next();
+        String pla=Entradas.leerPlaca();
         String tax=capturaNameDriver();
         Taxi nuevo=new Taxi(pla, tax);
         return nuevo;
     }
     
     public static String capturaNameDriver(){
-        Scanner sn=new Scanner(System.in);
         System.out.println("Escriba nombre de taxista");
-        String taxista=sn.nextLine();
+        String taxista=Entradas.leerLinea();
         return taxista;
     }
     
     public static void loginTaxista(ArrayList<Propietario>flotasPlataforma){
-        Scanner scan=new Scanner(System.in);
         System.out.println("Escriba la placa del taxi");
-        String pla=scan.next();
+        String pla=Entradas.leerPlaca();
         int[] hallar=new int[2];
         hallar=Procesamiento.buscarEnPlataforma(pla, flotasPlataforma);
         int prop=hallar[0];
         int tax=hallar[1];
         if(prop<0){
-                System.out.println("Intente de nuevo");
-                loginTaxista(flotasPlataforma);
+                System.out.println("Placa no registrada");
+                Principal.main();
         }
         else{
             inTaxista(flotasPlataforma, prop, tax);
@@ -75,7 +70,6 @@ public class Taxi
     }
     
     public static void inTaxista(ArrayList<Propietario>flotasPlataforma,int prop,int tax){
-        Scanner scan=new Scanner(System.in);
         Propietario esteProp=flotasPlataforma.get(prop);
         Taxi esteTax=flotasPlataforma.get(prop).getTaxi(tax);
         System.out.println("Bienvenid@ señor(a) "+esteTax.getDriver()+" a Denuncia Tax");
@@ -84,7 +78,7 @@ public class Taxi
         System.out.println("2. Ver mensaje de "+esteProp.getPropietario());
         //System.out.println("3. Enviar mensaje a "+esteProp.getPropietario());
         System.out.println("3. Regresar a menu de Usuarios");
-        int a=scan.nextInt();
+        int a=Entradas.leerOpcion(3);
         switch(a){
             case 1:{
                 Salidas.printDenunForTax(flotasPlataforma, prop, tax);

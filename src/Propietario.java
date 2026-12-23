@@ -1,5 +1,4 @@
 import java.util.ArrayList;
-import java.util.Scanner;
 
 public class Propietario
 {
@@ -48,8 +47,7 @@ public class Propietario
     
     public static ArrayList<Propietario> loginPropietario(ArrayList<Propietario>flotasPlataforma){
         System.out.println("Escriba el nombre de su flota");
-        Scanner scan=new Scanner(System.in);
-        String nom=scan.nextLine();
+        String nom=Entradas.leerLinea();
         if(Procesamiento.posEnFlota(nom, flotasPlataforma)>=0){
             int posc=Procesamiento.posEnFlota(nom, flotasPlataforma);
             Propietario estePropietario=flotasPlataforma.get(posc);
@@ -68,7 +66,7 @@ public class Propietario
             }
             else if(elige==2){
                 System.out.println("Digite la placa del taxi:");
-                String p=scan.next();
+                String p=Entradas.leerPlaca();
                 int posPlaca=flotasPlataforma.get(posc).buscarTaxi(p);
                 if(posPlaca>=0){
                     Salidas.printDenunTaxi(flotasPlataforma,posc, posPlaca);
@@ -84,7 +82,7 @@ public class Propietario
             }
             else if(elige==4){
                 System.out.println("Escriba la placa del taxi:");
-                String pla=scan.next();
+                String pla=Entradas.leerPlaca();
                 int halla=flotasPlataforma.get(posc).buscarTaxi(pla);
                 if(halla<0){
                     System.out.println("Taxi no esta registrado en su flota");
@@ -99,10 +97,6 @@ public class Propietario
             }
             else if(elige==5){
                Principal.main();
-            }
-            else{
-                System.out.println("Opcion no existe, vuelve a intentarlo");
-                logeadoPropietario(flotasPlataforma,nom);
             }
         }
         else{
@@ -118,7 +112,6 @@ public class Propietario
         
     }
     public static ArrayList<Propietario> logeadoPropietario(ArrayList<Propietario>flotasPlataforma, String nom){
-        Scanner scan= new Scanner(System.in);
         if(Procesamiento.posEnFlota(nom, flotasPlataforma)>=0){
             int posc=Procesamiento.posEnFlota(nom, flotasPlataforma);
             Propietario estePropietario=flotasPlataforma.get(posc);
@@ -137,7 +130,7 @@ public class Propietario
             }
             else if(elige==2){
                 System.out.println("Digite la placa del taxi:");
-                String p=scan.next();
+                String p=Entradas.leerPlaca();
                 int posPlaca=flotasPlataforma.get(posc).buscarTaxi(p);
                 if(posPlaca>=0){
                     Salidas.printDenunTaxi(flotasPlataforma,posc, posPlaca);
@@ -153,7 +146,7 @@ public class Propietario
             }
             else if(elige==4){
                 System.out.println("Escriba la placa del taxi:");
-                String pla=scan.next();
+                String pla=Entradas.leerPlaca();
                 int halla=flotasPlataforma.get(posc).buscarTaxi(pla);
                 if(halla<0){
                     System.out.println("Taxi no esta registrado en su flota");
@@ -169,15 +162,11 @@ public class Propietario
             else if(elige==5){
                Principal.main();
             }
-            else{
-                System.out.println("Opcion no existe, vuelve a intentarlo");
-                logeadoPropietario(flotasPlataforma,nom);
-            }
         }
         else{
             System.out.println("No se encuentra, registraremos su flota");
             System.out.println("Digite nombre de flota:");    
-            String flot=scan.nextLine();
+            String flot=Entradas.leerLinea();
             Propietario nuevo=new Propietario(flot);
             flotasPlataforma.add(nuevo);
             Persistencia.registroFlota(flot);
