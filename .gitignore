@@ -1,0 +1,6 @@
+# Compiled classes
+*.class
+out/
+
+# Log the program writes in the folder it runs from
+persistencia.txt
