@@ -1,0 +1,21 @@
+name: test
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  session:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 17
+      - run: javac -encoding UTF-8 -d out src/*.java
+      - name: Run one scripted session
+        shell: bash
+        run: |
+          java -Dfile.encoding=UTF-8 -cp out Principal < tests/session.txt | diff --strip-trailing-cr tests/expected.txt -
+          grep -q "Motivo: Exceso de tarifa" persistencia.txt
