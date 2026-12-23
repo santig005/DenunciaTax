@@ -1,9 +1,7 @@
-import java.util.Scanner;
 import java.util.ArrayList;
 
 public class Denuncia
 {
-    Scanner scan=new Scanner(System.in);
     private String placa;
     private String motivo;
     private String descripcion="Sin descripcion";
@@ -40,7 +38,7 @@ public class Denuncia
     
     public String capturaPlaca(){
         System.out.println("Placa que quiere denunciar:");
-        String placa=scan.nextLine();
+        String placa=Entradas.leerPlaca();
         return placa;
     }
     
@@ -51,7 +49,7 @@ public class Denuncia
     
     public String capturaDescripcion(){
         System.out.println("Mas detalles si lo desea: ");
-        String descrip=scan.nextLine();
+        String descrip=Entradas.leerLinea();
         if(descrip.length()>3){
             this.descripcion=descrip;
         }
@@ -60,12 +58,11 @@ public class Denuncia
     
     public String capturaMomento(){
         System.out.println("Fecha en que ocurrio: ");
-        String momento=scan.nextLine();
+        String momento=Entradas.leerLinea();
         return momento;
     }
     
     public static ArrayList<Propietario> crearDenuncia(ArrayList<Propietario>flotasPlataforma){
-        Scanner scan=new Scanner(System.in);
         System.out.println("Bienvenido a DenunciaTax, ingrese los datos de su denuncia");  
         Denuncia nuevaDenun=new Denuncia();
         String placa=nuevaDenun.capturaPlaca();
@@ -78,7 +75,7 @@ public class Denuncia
         System.out.println("1. Si");
         System.out.println("2. Volver a crear una Denuncia");
         System.out.println("3. No quiero crear Denuncia");
-        int des=scan.nextInt();
+        int des=Entradas.leerOpcion(3);
         if(des==1){
             int[] hallar=new int[2];
             hallar=Procesamiento.buscarEnPlataforma(placa, flotasPlataforma);

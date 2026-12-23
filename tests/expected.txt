@@ -1,0 +1,145 @@
+Que tipo de usuario es?
+1. Pasajero
+2. Propietario
+3. Taxista
+
+4. Salir
+Opcion no valida, escriba un numero del 1 al 4:
+Opcion no valida, escriba un numero del 1 al 4:
+Escriba la placa del taxi
+Placa no registrada
+Que tipo de usuario es?
+1. Pasajero
+2. Propietario
+3. Taxista
+
+4. Salir
+Escriba el nombre de su flota
+No se encuentra, registraremos su flota
+Listo!!, quedó registrada como Flota Demo
+Bienvenido Flota Demo a DenunciaTax
+Que desea hacer?
+1. Registrar nuevo vehiculo
+2. Buscar denuncias de un taxi en especifico
+3. Ver informe detallado de las denuncias hechas a la flota
+4. Enviar mensaje a taxista
+5. Regresar a menú de usuarios
+Escriba la placa del taxi
+Escriba nombre de taxista
+Taxi añadido
+Bienvenido Flota Demo a DenunciaTax
+Que desea hacer?
+1. Registrar nuevo vehiculo
+2. Buscar denuncias de un taxi en especifico
+3. Ver informe detallado de las denuncias hechas a la flota
+4. Enviar mensaje a taxista
+5. Regresar a menú de usuarios
+Que tipo de usuario es?
+1. Pasajero
+2. Propietario
+3. Taxista
+
+4. Salir
+Bienvenido a DenunciaTax, ingrese los datos de su denuncia
+Placa que quiere denunciar:
+Motivo de denuncia: 
+1. Mal trato
+2. Exceso de tarifa
+3. Mala conducta
+4. Mala conduccion
+5. Otro
+Mas detalles si lo desea: 
+Fecha en que ocurrio: 
+La placa denunciada es: abc 123
+El motivo es: Exceso de tarifa
+La descripcion es: Cobro el doble
+El momento fue: 14/01/2023
+Desea registrar la denuncia?
+1. Si
+2. Volver a crear una Denuncia
+3. No quiero crear Denuncia
+Denuncia registrada con éxito
+Que desea hacer?
+1. Registrar otra denuncia
+2. Regresar a menú de usuarios
+Que tipo de usuario es?
+1. Pasajero
+2. Propietario
+3. Taxista
+
+4. Salir
+Escriba el nombre de su flota
+Bienvenido Flota Demo a DenunciaTax
+Que desea hacer?
+1. Registrar nuevo vehiculo
+2. Buscar denuncias de un taxi en especifico
+3. Ver informe detallado de las denuncias hechas a la flota
+4. Enviar mensaje a taxista
+5. Regresar a menú de usuarios
+La flota Flota Demo cuenta con 1 denuncia(s) registrada(s):
+ 
+El taxi con placa ABC 123 es conducido por Ana Prueba cuenta con 1 denuncia(s):
+ 
+Denuncia numero 1:
+La placa denunciada es: abc 123
+El motivo es: Exceso de tarifa
+La descripcion es: Cobro el doble
+El momento fue: 14/01/2023
+ 
+Bienvenido Flota Demo a DenunciaTax
+Que desea hacer?
+1. Registrar nuevo vehiculo
+2. Buscar denuncias de un taxi en especifico
+3. Ver informe detallado de las denuncias hechas a la flota
+4. Enviar mensaje a taxista
+5. Regresar a menú de usuarios
+Escriba la placa del taxi:
+coincide
+Ingrese el mensaje que quiere enviarle al taxista:
+Mensaje enviado con éxito
+Bienvenido Flota Demo a DenunciaTax
+Que desea hacer?
+1. Registrar nuevo vehiculo
+2. Buscar denuncias de un taxi en especifico
+3. Ver informe detallado de las denuncias hechas a la flota
+4. Enviar mensaje a taxista
+5. Regresar a menú de usuarios
+Que tipo de usuario es?
+1. Pasajero
+2. Propietario
+3. Taxista
+
+4. Salir
+Escriba la placa del taxi
+Bienvenid@ señor(a) Ana Prueba a Denuncia Tax
+Que desea hacer?
+1. Ver denuncias recibidas
+2. Ver mensaje de Flota Demo
+3. Regresar a menu de Usuarios
+Usted cuenta con 1 denuncia(s):
+ 
+Denuncia numero 1:
+La placa denunciada es: abc 123
+El motivo es: Exceso de tarifa
+La descripcion es: Cobro el doble
+El momento fue: 14/01/2023
+ 
+Bienvenid@ señor(a) Ana Prueba a Denuncia Tax
+Que desea hacer?
+1. Ver denuncias recibidas
+2. Ver mensaje de Flota Demo
+3. Regresar a menu de Usuarios
+Flota Demo le ha enviado el siguiente mensaje:
+Ok
+ 
+Bienvenid@ señor(a) Ana Prueba a Denuncia Tax
+Que desea hacer?
+1. Ver denuncias recibidas
+2. Ver mensaje de Flota Demo
+3. Regresar a menu de Usuarios
+Que tipo de usuario es?
+1. Pasajero
+2. Propietario
+3. Taxista
+
+4. Salir

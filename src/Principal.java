@@ -1,11 +1,14 @@
 import java.util.ArrayList;
-import java.util.Scanner;
 
 public class Principal
 {   
-    static Scanner scan=new Scanner(System.in);
     static ArrayList<Propietario>flotasPlataforma=new ArrayList<>();
     
+    public static void main(String[] args){
+        main();
+    }
+    
+    // Menu de usuarios: las demas clases vuelven aqui
     public static void main(){
         
         int user = Entradas.pedirOpcion();
